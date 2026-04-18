@@ -43,6 +43,9 @@ const showwinner = (winner) => {
     setTimeout(() => {
         alert(`Congratulations, winner is ${winner}`)
         disabledboxes();
+        setTimeout(() => {
+            location.reload();
+        }, 200);
     }, 200)
 }
 
