@@ -63,5 +63,5 @@ const reset = () => {
     turnO = true;
     enabledboxes();
 }
-newgame.addEventListener("click", reset);
+newgamebtn.addEventListener("click", reset);
 resetbtn.addEventListener("click", reset);
